@@ -30,6 +30,25 @@
 .theme-darker,
 .theme-midnight,
 .visual-refresh {
+    --ansi-black: var(--base02) !important;
+    --ansi-red: var(--base08) !important;
+    --ansi-green: var(--base0B) !important;
+    --ansi-yellow: var(--base0A) !important;
+    --ansi-blue: var(--base0D) !important;
+    --ansi-magenta: var(--base0E) !important;
+    --ansi-cyan: var(--base0C) !important;
+    --ansi-white: var(--base07) !important;
+
+    --ansi-bright-black: var(--base02) !important;
+    --ansi-bright-red: var(--base08) !important;
+    --ansi-bright-green: var(--base0B) !important;
+    --ansi-bright-yellow: var(--base0A) !important;
+    --ansi-bright-blue: var(--base0D) !important;
+    --ansi-bright-magenta: var(--base0E) !important;
+    --ansi-bright-cyan: var(--base0C) !important;
+    --ansi-bright-white: var(--base07) !important;
+
+
     --activity-card-background: var(--base01) !important;
     --background-accent: var(--base03) !important;
     --background-floating: var(--base02) !important;
@@ -208,41 +227,7 @@
     --__lottieIconColor: var(--base03) !important;
     --card-background-default: var(--base02) !important;
     --redesign-button-secondary-background: var(--base03) !important;
-
-    --ansi-black: var(--base02) !important;
-    --ansi-red: var(--base08) !important;
-    --ansi-green: var(--base0B) !important;
-    --ansi-yellow: var(--base0A) !important;
-    --ansi-blue: var(--base0D) !important;
-    --ansi-magenta: var(--base0E) !important;
-    --ansi-cyan: var(--base0C) !important;
-    --ansi-white: var(--base07) !important;
-
-    --ansi-bright-black: var(--base02) !important;
-    --ansi-bright-red: var(--base08) !important;
-    --ansi-bright-green: var(--base0B) !important;
-    --ansi-bright-yellow: var(--base0A) !important;
-    --ansi-bright-blue: var(--base0D) !important;
-    --ansi-bright-magenta: var(--base0E) !important;
-    --ansi-bright-cyan: var(--base0C) !important;
-    --ansi-bright-white: var(--base07) !important;
 }
-
-/*.hljs-ansi-foreground-red {
-    color: var(--base08) !important;
-}
-.hljs-ansi-foreground-green {
-    color: var(--base0B) !important;
-}
-.hljs-ansi-foreground-yellow {
-    color: var(--base0A) !important;
-}
-.hljs-ansi-foreground-blue {
-    color: var(--base0D) !important;
-}
-.hljs-ansi-foreground-magenta {
-    color: var(--base0E) !important;
-}*/
 
 
 /*--- Default Color Swap ---*/
